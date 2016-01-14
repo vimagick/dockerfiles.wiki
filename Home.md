@@ -9,3 +9,4 @@ Dockerfile Best Practices
 - Avoid unnecessary softwares/layers
 - Always `RUN set -xe && ...` to verbose
 - Use `docker-compose` to manage
+- Use official docker images
